@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio | Guerrero Studio Co</title>
+  <!-- FAVICON -->
+  <link rel="icon" href="assets/icons/favicon.ico" type="image/png">
+  <link rel="shortcut icon" href="assets/icons/sroso_icon.png" type="image/x-icon">
+  <!-- Tipografía -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/particular-pages.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<!-- CAMBIO: Usar body-standard-page en lugar de portafolio-page -->
+<body class="body-standard-page">
+  <!-- Header -->
+  <header class="header">
+    <!-- Izquierda: logo + redes -->
+    <div class="header-left">
+      <div class="logo-container">
+        <a class="logo" href="index.html">|EM|</a>
+      </div>
+      <div class="social-icons">
+        <a href="https://instagram.com/guerrerostudio.co" target="_blank" aria-label="Instagram">
+          <img src="assets/icons/instagram_icon.png" alt="Instagram" />
+        </a>
+        <a href="https://youtube.com/@guerrerostudio" target="_blank" aria-label="YouTube">
+          <img src="assets/icons/youtube_icon.png" alt="YouTube" />
+        </a>
+        <a href="https://tiktok.com/@guerrerostudio" target="_blank" aria-label="TikTok">
+          <img src="assets/icons/tiktok_icon.png" alt="TikTok" />
+        </a>
+      </div>
+    </div>
+
+    <!-- Centro: nav -->
+    <div class="header-center">
+      <nav class="nav">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li class="separator">|</li>
+          <li><a href="portafolio.html" class="active">Portafolio</a></li>
+          <li class="separator">|</li>
+          <li><a href="store.html">Tienda</a></li>
+          <li class="separator">|</li>
+          <li><a href="about.html">EM somos</a></li>
+          <li class="separator">|</li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- Derecha: enlace especial -->
+    <div class="header-right">
+      <a class="logo studio-mark" href="oscar.html">|OG|</a>
+      <a href="oscar.html" class="studio-link">
+        Guerrero<br>
+        Studio<br>
+        Co
+      </a>
+    </div>
+  </header>
+
+  <!-- CAMBIO: Usar main-standard en lugar de portafolio-main -->
+  <main class="main-standard">
+    <!-- CAMBIO: Usar hero-split-standard en lugar de portafolio-hero-split -->
+    <section class="hero-split-standard">
+  <!-- Mitad izquierda: fondo de color (actualmente #feffb6 o el que tengas) -->
+  <div class="hero-left-standard">
+    <h1>Diferentes disciplinas artísticas</h1>
+  </div>
+  
+  <!-- Mitad derecha: fondo blanco con los iconos -->
+  <div class="hero-right-standard">
+    <nav class="portafolio-categories-horizontal">
+      <div class="categories-container-horizontal">
+        <button class="category-circle-btn active" data-filter="digital">
+          <div class="circle-container">
+            <img src="assets/icons/digital.png" alt="Digital" class="category-icon">
+          </div>
+        </button>
+        <button class="category-circle-btn" data-filter="tradicional">
+          <div class="circle-container">
+            <img src="assets/icons/tradicional.png" alt="Tradicional" class="category-icon">
+          </div>
+        </button>
+        <button class="category-circle-btn" data-filter="pinturas">
+          <div class="circle-container">
+            <img src="assets/icons/pintura.png" alt="Pinturas" class="category-icon">
+          </div>
+        </button>
+      </div>
+      <div class="category-title-display">
+        <h3 id="category-title">Arte Digital</h3>
+        <p id="category-description">Explora nuestras creaciones digitales más recientes</p>
+      </div>
+    </nav>
+  </div>
+</section>
+
+    <!-- Gallery de Digital -->
+    <section id="gallery-digital" class="gallery-section active">
+      <div class="gallery-grid" data-category="digital">
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (1).jpg" alt="Obra Digital 1" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 1</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (2).jpg" alt="Obra Digital 2" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 2</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (3).jpg" alt="Obra Digital 3" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 3</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (4).jpg" alt="Obra Digital 4" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 4</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (5).jpg" alt="Obra Digital 5" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 5</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (6).jpg" alt="Obra Digital 6" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 6</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (7).jpg" alt="Obra Digital 7" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 7</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (8).jpg" alt="Obra Digital 8" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 8</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (9).jpg" alt="Obra Digital 9" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 9</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (10).jpg" alt="Obra Digital 10" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 10</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (11).jpg" alt="Obra Digital 11" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 11</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (12).jpg" alt="Obra Digital 12" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 12</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (13).jpg" alt="Obra Digital 13" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 13</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/digital/og_digital (14).jpg" alt="Obra Digital 14" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Obra Digital 14</h3>
+                  <p class="artwork-technique">Digital</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Descripción de la obra.</p>
+                </div>
+              </article>
+          </div>
+        </div>
+        
+        <button class="carousel-btn next-btn" aria-label="Siguiente">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Gallery de Tradicional -->
+    <section id="gallery-tradicional" class="gallery-section">
+      <div class="gallery-grid" data-category="tradicional">
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/tradicional/adn.jpg" alt="Raíces" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>"Raíces"</h3>
+                  <p class="artwork-technique">Tinta china sobre papel</p>
+                  <p class="artwork-year">2023</p>
+                  <p class="artwork-desc">Estudio de texturas y formas inspiradas en la naturaleza.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/tradicional/habitacion.jpg" alt="Mirada Ancestral" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>Retrato "Mirada Ancestral"</h3>
+                  <p class="artwork-technique">Lápiz grafito y carboncillo</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Homenaje a las tradiciones indígenas colombianas.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/tradicional/historieta001.jpg" alt="Historieta 001" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>"Historieta 001"</h3>
+                  <p class="artwork-technique">Tinta y papel</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Ilustración tradicional para cómic.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/tradicional/mujerperla.jpg" alt="Mujer Perla" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>"Mujer Perla"</h3>
+                  <p class="artwork-technique">Tinta china</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Retrato artístico.</p>
+                </div>
+              </article>
+              
+              <article class="artwork-card">
+                <div class="artwork-image">
+                  <img src="assets/images/tradicional/ratonespacial.jpg" alt="Ratón Espacial" loading="lazy">
+                </div>
+                <div class="artwork-info">
+                  <h3>"Ratón Espacial"</h3>
+                  <p class="artwork-technique">Tinta y acuarela</p>
+                  <p class="artwork-year">2024</p>
+                  <p class="artwork-desc">Ilustración fantástica.</p>
+                </div>
+              </article>
+      </div>
+    </section>
+
+    <!-- Gallery de Pinturas -->
+    <section id="gallery-pinturas" class="gallery-section">
+      <div class="gallery-grid" data-category="pinturas">
+        <div class="no-artworks-message">
+          <h3>Pinturas</h3>
+          <p>Próximamente nuevas obras en esta categoría.</p>
+          <p>Para agregar nuevas imágenes, coloca los archivos en la carpeta <code>assets/images/pinturas/</code> y actualiza este archivo HTML agregando nuevos <code>&lt;article class="artwork-card"&gt;</code> con la información correspondiente.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>© 2025 Oscar Guerrero – Guerrero Studio Co</p>
+    <div class="footer-links">
+      <a href="https://instagram.com/guerrero.studio.co" target="_blank">Instagram</a>
+      <a href="https://wa.me/573001112233" target="_blank">WhatsApp</a>
+      <a href="mailto:guerrerostudio.co@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <!-- JavaScript para el portafolio -->
+  <script src="js/portafolio.js"></script>
+</body>
+</html>
