@@ -33,6 +33,11 @@
     </div>
 
     <div class="header-center">
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
       <nav class="nav">
         <ul class="nav-list">
           <li><a href="index.html">Inicio</a></li>
@@ -50,7 +55,7 @@
 
     <div class="header-right">
       <a class="logo studio-mark" href="oscar.html">|OG|</a>
-      <a href="oscar.html" class="studio-link">
+      <a href="studio.html" class="studio-link">
         Guerrero<br>
         Studio<br>
         Co
@@ -58,8 +63,8 @@
     </div>
   </header>
 
-  <main class="main-standard">
-    <section class="hero-split-standard">
+  <main class="main-standard tight-main">
+    <section class="hero-split-standard hero-split-cream">
       <div class="hero-left-standard">
         <h1>Arte y Diseños exclusivos</h1>
       </div>
@@ -78,6 +83,9 @@
       </div>
 
       <div class="store-grid">
+        <!-- Para agregar más productos: copia la estructura <article class="artwork-card"> a continuación.
+             Cambia src de img por la nueva imagen en assets/images/,
+             actualiza alt, h3 (título), .artwork-technique, .product-price, .artwork-desc, href del enlace -->
         <article class="artwork-card">
           <div class="artwork-image">
             <img src="assets/images/digital/digital-1.jpg" alt="Print Raíces" loading="lazy">
@@ -208,7 +216,28 @@
     </div>
   </footer>
 
+  <!-- Modal para visualizar productos maximizados -->
+  <!-- Para agregar más productos: agrega nuevos <article class="artwork-card"> dentro de <div class="store-grid">.
+      Incluye imagen en assets/images/, título, técnica, precio, descripción y enlace. -->
+  <div id="artwork-modal" class="modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Cerrar modal">&times;</button>
+      <div class="modal-image">
+        <img id="modal-img" src="" alt="">
+      </div>
+      <div class="modal-info">
+        <h3 id="modal-title"></h3>
+        <p id="modal-technique"></p>
+        <p id="modal-price"></p>
+        <p id="modal-desc"></p>
+        <a id="modal-link" href="" class="btn btn-secondary">Reservar</a>
+      </div>
+    </div>
+  </div>
+
   <!-- Scripts -->
+  <script src="js/main.js"></script>
   <script src="js/form.js"></script>
 </body>
 

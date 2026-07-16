@@ -1,0 +1,313 @@
+/* ============================================
+   PORTAFOLIO OVERRIDES - VERSIÓN CORREGIDA
+   Grid perfectamente alineado, sin bordes redondeados,
+   sin franja blanca, solo hover sobre la imagen.
+   ============================================ */
+
+/* ---------- 1. RESET COMPLETO DE LA GALERÍA ---------- */
+.gallery-section {
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.gallery-section::before,
+.gallery-section::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* ---------- 2. CONFIGURACIÓN DEL GRID (ALINEADO) ---------- */
+.gallery-grid {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)) !important;
+  gap: 1rem !important;
+  padding: 2rem !important;
+  max-width: 1400px !important;
+  margin: 0 auto !important;
+  grid-auto-flow: row !important; /* elimina dense que causaba desorden */
+}
+
+/* ---------- 3. TARJETAS: SIN MÁRGENES NI TRANSFORMACIONES ---------- */
+.artwork-card {
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+  rotate: 0deg !important;
+  animation: none !important;
+  transition: none !important;
+  background: transparent !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  overflow: hidden;
+}
+
+/* Eliminar cualquier pseudoclase que afecte a hijos nones/pares */
+.gallery-grid .artwork-card:nth-child(odd),
+.gallery-grid .artwork-card:nth-child(even) {
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+  transform: none !important;
+  rotate: 0deg !important;
+}
+
+/* ---------- 4. CONTENEDOR DE LA IMAGEN ---------- */
+.artwork-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  background-color: #f5f5f5;
+  cursor: pointer;
+  border-radius: 0 !important;
+}
+
+.artwork-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 0 !important;
+  transition: none !important;
+  transform: none !important;
+}
+
+/* ---------- 5. MEMBRETE (HOVER) ---------- */
+.hover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 1rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  backdrop-filter: blur(4px);
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.hover-overlay strong {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  font-family: 'Playfair Display', serif;
+  display: block;
+  font-weight: 700;
+}
+
+.hover-overlay span {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.artwork-image:hover .hover-overlay {
+  opacity: 1;
+}
+
+/* ---------- 6. OCULTAR LA INFORMACIÓN VISUAL DEBAJO ---------- */
+.artwork-info {
+  display: none !important;
+}
+
+/* ---------- 7. MODAL (SIN BORDES REDONDEADOS) ---------- */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.9);
+  animation: fadeIn 0.2s;
+}
+
+.modal-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.modal-container {
+  position: relative;
+  width: 90%;
+  max-width: 1200px;
+  margin: 5vh auto;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 90vh;
+}
+
+.modal-image-container {
+  max-width: 90%;
+  max-height: 70vh;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border-radius: 0 !important;
+}
+
+.modal-image-container img {
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  object-fit: contain;
+  display: block;
+}
+
+.modal-caption {
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 1rem 2rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  backdrop-filter: blur(8px);
+  max-width: 80%;
+  border-radius: 0 !important;
+}
+
+.modal-caption h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1.4rem;
+  font-family: 'Playfair Display', serif;
+}
+
+.modal-caption p {
+  margin: 0.2rem 0;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Botones de navegación (cuadrados) */
+.modal-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  font-size: 2.5rem;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  border-radius: 0 !important;
+}
+
+.modal-nav:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: translateY(-50%) scale(1.05);
+}
+
+.prev {
+  left: 1rem;
+}
+
+.next {
+  right: 1rem;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  background: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  z-index: 20;
+  transition: 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 !important;
+}
+
+.modal-close:hover {
+  background: #666;
+  transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* ---------- 8. RESPONSIVE ---------- */
+@media (max-width: 768px) {
+  .gallery-grid {
+    gap: 1rem !important;
+    padding: 1rem !important;
+  }
+  .artwork-image {
+    height: 220px;
+  }
+  .modal-container {
+    width: 95%;
+    height: 85vh;
+  }
+  .modal-image-container {
+    max-width: 95%;
+    max-height: 55vh;
+  }
+  .modal-nav {
+    width: 40px;
+    height: 40px;
+    font-size: 1.8rem;
+  }
+  .modal-caption {
+    padding: 0.6rem 1rem;
+    max-width: 90%;
+  }
+  .modal-caption h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+/* ---------- 9. FORZAR QUE LOS BOTONES DE CATEGORÍA NO TENGAN REDONDEO ---------- */
+.category-circle-btn,
+.category-circle-btn .circle-container,
+.category-circle-btn.active {
+  border-radius: 0 !important;
+}
+
+/* ---------- 10. ELIMINAR CUALQUIER FONDO ANIMADO DEL BODY (OPCIONAL) ---------- */
+body.body-standard-page::before,
+body.body-standard-page::after {
+  display: none !important;
+  content: none !important;
+  animation: none !important;
+}

@@ -40,8 +40,11 @@
         </div>
 
         <!-- Centro: nav -->
-        <div class="header-center">
-            <nav class="nav">
+        <div class="header-center">            <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>            <nav class="nav">
                 <ul class="nav-list">
                     <li><a href="index.html">Inicio</a></li>
                     <li class="separator">|</li>
@@ -59,9 +62,9 @@
         <!-- Derecha: enlace especial -->
         <div class="header-right">
           <a class="logo studio-mark" href="oscar.html">|OG|</a>
-          <a href="oscar.html" class="studio-link">
-            Oscar<br>
+          <a href="studio.html" class="studio-link">
             Guerrero<br>
+            Studio<br>
             Co
           </a>
         </div>
@@ -69,31 +72,25 @@
 
     <main class="main-standard">
         <!-- HERO DIVIDIDO -->
-        <section class="hero-split-standard">
-            <!-- Mitad izquierda: Fondo uva crema -->
+        <section class="hero-split-standard hero-split-oscar">
             <div class="hero-left-standard">
-                <h1>Oscar Eduardo<br>Guerrero Gil</h1>
-                <p class="hero-subtitle-standard">Artista plástico · Ilustrador · Muralista · Gestor cultural</p>
+            <h1><span>Oscar Eduardo</span><br><span class="accent-name">Guerrero Gil</span></h1>
+            <p class="hero-subtitle-standard">Artista plástico · Ilustrador · Muralista · Gestor cultural</p>
+        </div>
+
+        <div class="hero-right-standard">
+            <div class="hero-right-text">
+                <h2>Desde el Valle del Cauca con Amor</h2>
+                <p>Oscar Eduardo Guerrero Gil es un artista visual y diseñador colombiano con sede en Palmira, Valle del Cauca. Su trayectoria multidisciplinaria abarca la pintura, el muralismo, la ilustración, el diseño visual y la gestión de proyectos culturales.</p>
+                <p>Con más de 10 años como gestor cultural, ha contribuido al fortalecimiento de iniciativas artísticas en su región, promoviendo la reflexión estética, la formación de públicos y la articulación entre arte, cultura y comunidad.</p>
+                <p>Su práctica artística se fundamenta en la exploración del color, la sensibilidad estética y la relación entre percepción, emoción e intelecto, integrando procesos de pensamiento visual con experiencias pictóricas simbólicas y contemporáneas.</p>
             </div>
-            
-            <!-- Mitad derecha: Fondo blanco con imagen de perfil -->
-            <div class="hero-right-standard">
-                <div class="about-hero-image">
-                    <img src="assets/icons/sroso_icon.png" alt="Oscar Guerrero Logo" />
-                </div>
-            </div>
-        </section>
+        </div>
+    </section>
 
         <!-- CONTENIDO PRINCIPAL SOBRE OSCAR -->
         <section class="about-content">
             <div class="about-container">
-                <!-- Sección: Presentación -->
-                <div class="about-section profile-section">
-                    <h2>Desde el Valle del Cauca con Amor</h2>
-                    <p>Oscar Eduardo Guerrero Gil es un artista visual y diseñador colombiano con sede en Palmira, Valle del Cauca. Su trayectoria multidisciplinaria abarca la pintura, el muralismo, la ilustración, el diseño visual y la gestión de proyectos culturales.</p>
-                    <p>Con más de 10 años como gestor cultural, ha contribuido al fortalecimiento de iniciativas artísticas en su región, promoviendo la reflexión estética, la formación de públicos y la articulación entre arte, cultura y comunidad.</p>
-                    <p>Su práctica artística se fundamenta en la exploración del color, la sensibilidad estética y la relación entre percepción, emoción e intelecto, integrando procesos de pensamiento visual con experiencias pictóricas simbólicas y contemporáneas.</p>
-                </div>
 
                 <!-- Sección: Formación Académica -->
                 <div class="about-section education-section">
@@ -110,38 +107,14 @@
                 <!-- Sección: Habilidades -->
                 <div class="about-section skills-section">
                     <h2>Habilidades</h2>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-icon">🎨</div>
-                            <h3>Diseño Visual</h3>
-                            <p>Branding, ilustración, composición</p>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">📱</div>
-                            <h3>Diseño Web</h3>
-                            <p>Experiencias digitales únicas</p>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">📷</div>
-                            <h3>Fotografía & Video</h3>
-                            <p>Producción de contenido visual</p>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">🚀</div>
-                            <h3>Marketing Visual</h3>
-                            <p>Estrategias que conectan</p>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">🏛️</div>
-                            <h3>Gestión Cultural</h3>
-                            <p>Proyectos artísticos y comunitarios</p>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon">🖼️</div>
-                            <h3>Muralismo</h3>
-                            <p>Arte público e intervención urbana</p>
-                        </div>
-                    </div>
+                    <ul class="education-list skills-list">
+                        <li><strong>Diseño Visual</strong> — Branding, ilustración y composición.</li>
+                        <li><strong>Diseño Web</strong> — Experiencias digitales únicas y funcionales.</li>
+                        <li><strong>Fotografía & Video</strong> — Producción de contenido visual.</li>
+                        <li><strong>Marketing Visual</strong> — Estrategias que conectan con la audiencia.</li>
+                        <li><strong>Gestión Cultural</strong> — Proyectos artísticos y comunitarios.</li>
+                        <li><strong>Muralismo</strong> — Arte público e intervención urbana.</li>
+                    </ul>
                 </div>
 
                 <!-- Sección: Antecedentes Artísticos -->
@@ -204,6 +177,7 @@
             <a href="mailto:guerrerostudio.co@gmail.com">Email</a>
         </div>
     </footer>
+    <script src="js/main.js"></script>
 </body>
 
 </html>
